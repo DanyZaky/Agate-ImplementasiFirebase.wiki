@@ -68,7 +68,26 @@ Tipe data boolean berfungsi sebagai kondisi iya atau tidak sedangkan enum diguna
 
 
 # 4 Technical Design
-## 2.1	Class Diagram
+## 4.1	Class Diagram
 ![class diagram](https://github.com/DanyZaky/Agate-ImplementasiFirebase/blob/main/class%20incre.jpg)
-## 2.2	Activity Diagram
+## 4.2	Activity Diagram
 ![activity diagram](https://github.com/DanyZaky/Agate-ImplementasiFirebase/blob/main/act%20incre.jpg)
+
+# 5 Administrative Data
+5.1 Server
+| Item | Value |
+| ------ | ------ |
+| Host IP | 192.168.100.100 |
+| Domain Name | https://console.firebase.google.com |
+5.2 Storage
+| Item | Value |
+| ------ | ------ |
+| Host IP | 192.168.100.100 |
+| Domain Name | gs://incremental-game-dz.appspot.com |
+5.3 Other
+| Item | Value |
+| ------ | ------ |
+| Project ID | incremental-game-dz |
+| Project Number | 349528082398 |
+| App ID | 1:349528082398:android:0ada91e86a38b3a6b9bf4f |
+| Package Name | com.dz.incrementalgame |
