@@ -16,11 +16,28 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 - Tap Screen
 - Tingkatan Level Resource 
 - Berbagai macam jenis resource
-- Achievemen
+- Achievement
 
-## 2 Technical Overview
+## 2 2.1 Technical Overview
 ### 2.1	Target System Requirements
 ### 2.2	Tools Used
 ### 2.3	Engines & Middleware
 ### 2.4	File Format
 ### 2.5	Technical Code
+
+## 3 Technical Feature
+### 3.1	Tap Screen
+#### 3.1.1 Solution
+#### 3.1.2	Selected Implementation
+### 3.3	Berbagai macam jenis resource
+#### 3.3.1 Solution
+#### 3.3.2	Selected Implementation
+### 3.4	Achievement
+#### 3.4.1 Solution
+#### 3.4.2	Selected Implementation
+
+## 4 Technical Design
+### 2.1	Class Diagram
+![class diagram](https://github.com/DanyZaky/Agate-ImplementasiFirebase/blob/main/class%20incre.jpg)
+### 2.2	Activity Diagram
+![activity diagram](https://github.com/DanyZaky/Agate-ImplementasiFirebase/blob/main/act%20incre.jpg)
