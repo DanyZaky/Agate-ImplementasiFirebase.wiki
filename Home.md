@@ -18,7 +18,7 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 - Berbagai macam jenis resource
 - Achievemen
 
-## 2 2.1 Technical Overview
+## 2 Technical Overview
 ### 2.1	Target System Requirements
 ### 2.2	Tools Used
 ### 2.3	Engines & Middleware
