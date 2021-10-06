@@ -74,17 +74,17 @@ Tipe data boolean berfungsi sebagai kondisi iya atau tidak sedangkan enum diguna
 ![activity diagram](https://github.com/DanyZaky/Agate-ImplementasiFirebase/blob/main/act%20incre.jpg)
 
 # 5 Administrative Data
-5.1 Server
+## 5.1 Server
 | Item | Value |
 | ------ | ------ |
 | Host IP | 192.168.100.100 |
 | Domain Name | https://console.firebase.google.com |
-5.2 Storage
+## 5.2 Storage
 | Item | Value |
 | ------ | ------ |
 | Host IP | 192.168.100.100 |
 | Domain Name | gs://incremental-game-dz.appspot.com |
-5.3 Other
+## 5.3 Other
 | Item | Value |
 | ------ | ------ |
 | Project ID | incremental-game-dz |
